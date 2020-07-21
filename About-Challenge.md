@@ -1,0 +1,8 @@
+# About the Challenge...
+At Zé, we were facing the issue of not knowing where are our couriers, making the current status of deliveries invisible to consumers and to our internal backoffice team. Therefore, we decided to start the development of a new app, to be used by each courier, called Zé Entregador.
+With this app, the couriers (its users) will not only manage data regarding orders that are being delivered but also will allow the retrieval of their geolocation information in real-time.
+Thus, while tracking each courier current location, we will be able to proper inform the consumers where their order is, thus, reducing their anxiety and also bringing quality, confidence and value for the entire experience with Zé.
+
+# What we need to define
+With the current volume of orders being sold at Zé, we expect to receive around 1M records of coordinates each day - we are considering that every courier will use the new app and this volume will grow each month following Zé's growth.
+The app is almost finished, and the couriers are already able to manage the order's information while associating them with the delivery of it, inform that the delivery of the order is starting, and also assign that the order was just delivered - we expect they do this when actually delivering the beverages to the consumer. So, for every action that the courier does regarding each order, we are collecting the location using the device's GPS sensor. Besides these moments, we are also collecting location data while the courier is driving to the consumer's place - this way we expect to send notifications to the consumer that his/her order is arriving or just arrived, for instance.
